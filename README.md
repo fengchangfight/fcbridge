@@ -1,4 +1,4 @@
-# fcbridge# Personal Agent Platform
+# Personal Agent Platform
 ## Architecture Design — V0.1
 
 **Status:** Initial Draft  
